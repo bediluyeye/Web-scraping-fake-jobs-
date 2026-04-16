@@ -1,0 +1,7 @@
+#Dependencies - Jobs Scraper API
+
+
+#Web Scraping
+requests==2.31.0
+beautifulsoup4==4.12.3
+pandas==2.2.1
